@@ -2,10 +2,10 @@ import { createSelector } from "@ngrx/store";
 import { EmployeeRecords } from "./employees-records";
 
 export interface AppState{
-     employeeRecords: EmployeeRecords[];
+     employees: EmployeeRecords[];
 }
 
-export const selectFeature = (state:AppState) => state.employeeRecords;
+export const selectFeature = (state:AppState) => state.employees;
 
 export const selectAll = createSelector(
     selectFeature,

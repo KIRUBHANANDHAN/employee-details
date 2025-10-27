@@ -1,0 +1,28 @@
+{
+    "employeeRecords": [
+        {
+            "name": "Kirubhanandhan",
+            "age": 26,
+            "designation": "Software Engineer",
+            "salary": "160000",
+            "location": "Chennai",
+            "experience": "5 years"
+        },
+        {
+            "name": "John Doe",
+            "age": 30,
+            "designation": "Project Manager",
+            "salary": "180000",
+            "location": "New York",
+            "experience": "5 years"
+        },
+        {
+            "name": "Jane Smith",
+            "age": 28,
+            "designation": "UI/UX Designer",
+            "salary": "170000",
+            "location": "San Francisco",
+            "experience": "4 years"
+        }
+    ]   
+}

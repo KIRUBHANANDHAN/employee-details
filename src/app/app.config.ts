@@ -6,14 +6,19 @@ import { provideAnimationsAsync } from '@angular/platform-browser/animations/asy
 import { provideStore,provideState } from '@ngrx/store';
 import { provideStoreDevtools } from '@ngrx/store-devtools';
 import { employeesReducer } from './state/employees.reducer';
+import { provideEffects } from '@ngrx/effects';
+import { EmployeesRecordsEffects } from './state/employees-records.effects';
+import { provideHttpClient } from '@angular/common/http';
 
 
 export const appConfig: ApplicationConfig = {
   providers: [provideZoneChangeDetection({ eventCoalescing: true }), provideRouter(routes), 
+    provideHttpClient(),
     provideAnimationsAsync(),
      provideStore(),
+     provideEffects(EmployeesRecordsEffects),
      provideState({
-      name:'employeeRecords',
+      name:'employees',
       reducer:employeesReducer
      }),
     provideStoreDevtools({ maxAge: 25, logOnly: false})
